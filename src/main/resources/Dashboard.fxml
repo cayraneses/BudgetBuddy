@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<BorderPane prefHeight="600.0"
+            prefWidth="900.0"
+            style="-fx-background-color: #ADD8E6;"
+            xmlns="http://javafx.com/javafx/17.0.12"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.example.budgetbuddy.DashboardController">
+
+    <!-- TOP HEADER -->
+    <top>
+
+        <VBox alignment="CENTER"
+              prefHeight="100"
+              spacing="10"
+              style="-fx-background-color: #7FB3D5;">
+
+            <padding>
+                <Insets bottom="20" top="20" />
+            </padding>
+
+            <Label text="BudgetBuddy Dashboard"
+                   style="-fx-text-fill: white;">
+
+                <font>
+                    <Font size="28" />
+                </font>
+
+            </Label>
+
+            <Label text="Track your income, expenses, and savings"
+                   style="-fx-text-fill: white;
+                          -fx-font-size: 14px;" />
+
+        </VBox>
+
+    </top>
+
+    <!-- CENTER CONTENT -->
+    <center>
+
+        <HBox alignment="CENTER"
+              spacing="30">
+
+            <padding>
+                <Insets bottom="30"
+                        left="30"
+                        right="30"
+                        top="30" />
+            </padding>
+
+            <!-- LEFT SIDE -->
+            <VBox prefWidth="350"
+                  spacing="20">
+
+                <!-- GOAL CARD -->
+                <VBox spacing="10"
+                      style="-fx-background-color: white;
+                             -fx-background-radius: 20;
+                             -fx-padding: 20;">
+
+                    <Label text="Savings Goal"
+                           style="-fx-font-size: 18px;
+                                  -fx-font-weight: bold;" />
+
+                    <TextField fx:id="goalField"
+                               promptText="Enter savings goal" />
+
+                    <Button text="Set Goal"
+                            onAction="#setGoal"
+                            style="-fx-background-color: #5DADE2;
+                                   -fx-text-fill: white;
+                                   -fx-background-radius: 10;" />
+
+                    <Label fx:id="goalDisplayLabel"
+                           text="Goal: ₱0.00"
+                           style="-fx-font-size: 16px;" />
+
+                </VBox>
+
+                <!-- INCOME CARD -->
+                <VBox spacing="10"
+                      style="-fx-background-color: white;
+                             -fx-background-radius: 20;
+                             -fx-padding: 20;">
+
+                    <Label text="Add Income"
+                           style="-fx-font-size: 18px;
+                                  -fx-font-weight: bold;" />
+
+                    <TextField fx:id="incomeField"
+                               promptText="Enter income amount" />
+
+                    <Button text="Add Income"
+                            onAction="#addIncome"
+                            style="-fx-background-color: #58D68D;
+                                   -fx-text-fill: white;
+                                   -fx-background-radius: 10;" />
+
+                    <Label fx:id="incomeDisplayLabel"
+                           text="Total Income: ₱0.00"
+                           style="-fx-font-size: 16px;" />
+
+                </VBox>
+
+                <!-- EXPENSE CARD -->
+                <VBox spacing="10"
+                      style="-fx-background-color: white;
+                             -fx-background-radius: 20;
+                             -fx-padding: 20;">
+
+                    <Label text="Add Expense"
+                           style="-fx-font-size: 18px;
+                                  -fx-font-weight: bold;" />
+
+                    <!-- EXPENSE TYPE -->
+                    <TextField fx:id="expenseTypeField"
+                               promptText="Expense Type (Food, Bills, etc.)" />
+
+                    <!-- EXPENSE AMOUNT -->
+                    <TextField fx:id="expenseField"
+                               promptText="Enter expense amount" />
+
+                    <Button text="Add Expense"
+                            onAction="#addExpense"
+                            style="-fx-background-color: #EC7063;
+                                   -fx-text-fill: white;
+                                   -fx-background-radius: 10;" />
+
+                    <Label fx:id="expenseDisplayLabel"
+                           text="Total Expenses: ₱0.00"
+                           style="-fx-font-size: 16px;" />
+
+                </VBox>
+
+            </VBox>
+
+            <!-- RIGHT SIDE -->
+            <VBox prefWidth="350"
+                  spacing="20">
+
+                <!-- BALANCE CARD -->
+                <VBox spacing="10"
+                      style="-fx-background-color: white;
+                             -fx-background-radius: 20;
+                             -fx-padding: 20;">
+
+                    <Label text="Current Balance"
+                           style="-fx-font-size: 18px;
+                                  -fx-font-weight: bold;" />
+
+                    <Label fx:id="balanceLabel"
+                           text="₱0.00"
+                           style="-fx-font-size: 30px;
+                                  -fx-text-fill: #2E86C1;
+                                  -fx-font-weight: bold;" />
+
+                </VBox>
+
+                <!-- SUMMARY CARD -->
+                <VBox spacing="10"
+                      style="-fx-background-color: white;
+                             -fx-background-radius: 20;
+                             -fx-padding: 20;">
+
+                    <Label text="Summary"
+                           style="-fx-font-size: 18px;
+                                  -fx-font-weight: bold;" />
+
+                    <TextArea fx:id="summaryArea"
+                              editable="false"
+                              wrapText="true"
+                              prefHeight="300"
+                              style="-fx-background-radius: 10;" />
+
+                </VBox>
+
+            </VBox>
+
+        </HBox>
+
+    </center>
+
+</BorderPane>

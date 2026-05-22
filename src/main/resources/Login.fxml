@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<VBox alignment="CENTER" prefHeight="247.0" prefWidth="230.0" spacing="15" style="-fx-background-color: #ADD8E6;" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.budgetbuddy.LoginController">
+
+    <Label text="BUDGETBUDDY LOGIN">
+      <font>
+         <Font name="Inter Semi Bold" size="15.0" />
+      </font></Label>
+
+    <TextField fx:id="usernameField" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="35.0" prefWidth="200.0" promptText="Username" />
+
+    <PasswordField fx:id="passwordField" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="35.0" prefWidth="200.0" promptText="Password" />
+
+    <Button onAction="#handleLogin" prefHeight="25.0" prefWidth="80.0" text="Login" />
+
+    <Button onAction="#openSignup" prefHeight="25.0" prefWidth="80.0" text="Sign Up" />
+
+</VBox>
